@@ -1,0 +1,27 @@
+
+
+DATASET 1 (hospital)
+Name:Diabetes 130 US hospitals for years 1999-2008
+URL:https://www.kaggle.com/datasets/brandao/diabetes/data
+License:CC0: Public Domain
+Original source: https://archive.ics.uci.edu/ml/datasets/Diabetes+130-US+hospitals+for+years+1999-2008
+Column names:encounter_id,patient_nbr,race,gender,age,weight,admission_type_id,discharge_disposition_id,admission_source_id,time_in_hospital,payer_code,medical_specialty,num_lab_procedures,num_procedures,num_medications,number_outpatient,number_emergency,number_inpatient,diag_1,diag_2,diag_3,number_diagnoses,max_glu_serum,A1Cresult,metformin,repaglinide,nateglinide,chlorpropamide,glimepiride,acetohexamide,glipizide,glyburide,tolbutamide,pioglitazone,rosiglitazone,acarbose,miglitol,troglitazone,tolazamide,examide,citoglipton,insulin,glyburide-metformin,glipizide-metformin,glimepiride-pioglitazone,metformin-rosiglitazone,metformin-pioglitazone,change,diabetesMed,readmitted
+
+
+
+DATASET 2 (survey)
+Name: Diabetes Health Indicators Dataset
+URL: https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset/data
+License: CC0: Public Domain
+Original source:
+Column names: Diabetes_binary,HighBP,HighChol,CholCheck,BMI,Smoker,Stroke,HeartDiseaseorAttack,PhysActivity,Fruits,Veggies,HvyAlcoholConsump,AnyHealthcare,NoDocbcCost,GenHlth,MentHlth,PhysHlth,DiffWalk,Sex,Age,Education,Income
+
+
+AFTER CLEANING
+Rows after cleaning (hospital): 69987
+Rows removed: 31779
+Main rows: 63116
+Replay rows: 6871
+Survey rows: 253680
+Diabetic respondents: 35346
+Respondents with heart disease: 23893
