@@ -78,6 +78,4 @@ Excel (Power Query, statistics) · MySQL 8 · MySQL Workbench · Power BI Deskto
 ## Author
 Built by **Kavya**. Feedback is welcome.
 
-## Notes
-- No passwords or tokens are stored in this repository.
-- The Power BI file connects to a local MySQL database. To use it, rebuild the database with the SQL files and update the data source.
+
