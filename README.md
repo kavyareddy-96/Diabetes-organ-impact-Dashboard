@@ -79,3 +79,5 @@ Excel (Power Query, statistics) · MySQL 8 · MySQL Workbench · Power BI Deskto
 Built by **Kavya**. Feedback is welcome.
 
 
+## Power BI file
+`powerbi/diabetes_dashboard.pbix` opens in Power BI Desktop with the data saved inside it. It was built on a local MySQL database, so refreshing needs that database: rebuild it with the scripts in `sql/` and update the data source.
