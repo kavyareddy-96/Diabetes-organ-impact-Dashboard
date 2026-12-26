@@ -2,12 +2,7 @@
   <img src="assets/readme_banner.png" alt="Diabetes Complications by Organ" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Excel-2A9D8F?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
-  <img src="https://img.shields.io/badge/MySQL-E76F51?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Power%20BI-E9A23B?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI">
-  <img src="https://img.shields.io/badge/No%20Python-0B2A43?style=for-the-badge" alt="No Python">
-</p>
+
 
 <p align="center"><em>An end-to-end analytics project: raw hospital and survey data → clean MySQL model → interactive Power BI dashboard, with Excel statistics and a simulated live feed.</em></p>
 
